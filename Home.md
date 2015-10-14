@@ -2,12 +2,12 @@
 
 ****Centralized Database****
 A Centralized database( sometimes abbreviated CDB ) is a database that is located, stored and maintained in a single location such as a mainframe computer or a server.Users in remote locations access the data the wide area network(WAN) using the application programs provided to access the data.The centralized database(the mainframe or server) should be able to satisfy all the request coming to the system, therefore could easily become a bottleneck. But since all the data reside in a single place it easier to maintain and backup data.Furthermore it is easier to maintain data integrity, because once data is stored.in a centralized database, outdated data is no longer available in other places.
-![](img6.jpg)
+
 
 
 
 ****Distributed Database****
-In a distributed database, the data is stored in a storage devices that are located in different physical locations.They are not attached to a common CPU but the Database is controlled by a central DBMS. Users access the data in a distributed database by accessing the WAN. To keep a distributed database up to date, it uses the replication and duplication processes.the replication process identifies changes in the distributed database and applies those changes to make sure that all distributed database look the same.Depending on the number of distributed database, this process could become very complex and time consuming.The duplication process identifies one database as a master database and duplicate that database.This process is not complicated as the replication process that makes sure that all the distributed  database have the same data.![](rdbms-cluster.jpg)
+In a distributed database, the data is stored in a storage devices that are located in different physical locations.They are not attached to a common CPU but the Database is controlled by a central DBMS. Users access the data in a distributed database by accessing the WAN. To keep a distributed database up to date, it uses the replication and duplication processes.the replication process identifies changes in the distributed database and applies those changes to make sure that all distributed database look the same.Depending on the number of distributed database, this process could become very complex and time consuming.The duplication process identifies one database as a master database and duplicate that database.This process is not complicated as the replication process that makes sure that all the distributed  database have the same data.
 
 
 ****Advantages of Centralized Database**** 
